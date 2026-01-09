@@ -1,0 +1,16 @@
+@import "tailwindcss";
+
+@source "../index.html";
+@source "./**/*.{js,ts,jsx,tsx}";
+
+@theme {
+    --font-sans: "Inter", ui-sans-serif, system-ui;
+}
+
+/* This tells Tailwind v4 that when a parent has the class 'dark', 
+   it should trigger dark mode styles */
+@variant dark (&:where(.dark, .dark *));
+
+html {
+    scroll-behavior: smooth;
+}
